@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0E1417</color>
+    <color name="surface">#151D22</color>
+    <color name="surface2">#1B262C</color>
+    <color name="field">#212E35</color>
+    <color name="stroke">#2A3A42</color>
+    <color name="accent">#4FD1A5</color>
+    <color name="accent_dark">#173B33</color>
+    <color name="income">#4FD1A5</color>
+    <color name="expense">#FF6B6B</color>
+    <color name="warning">#FFB74D</color>
+    <color name="text">#FFFFFF</color>
+    <color name="subtext">#8A9AA3</color>
+</resources>

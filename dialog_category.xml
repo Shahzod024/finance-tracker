@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/edtCatName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/input_bg"
+        android:hint="Название категории"
+        android:inputType="textCapSentences"
+        android:maxLines="1"
+        android:padding="16dp"
+        android:textColor="@color/text"
+        android:textColorHint="@color/subtext"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Цвет: проведи пальцем по градиенту"
+            android:textColor="@color/subtext"
+            android:textSize="14sp" />
+
+        <View
+            android:id="@+id/colorPreview"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/dot" />
+
+    </LinearLayout>
+
+    <com.example.expensetracker.ColorPickerView
+        android:id="@+id/colorPicker"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
